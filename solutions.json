@@ -1,0 +1,62 @@
+{
+  "Aphid": [
+    "Aphids are small insects. Use neem oil or insecticidal soap. Ladybugs also help. For serious cases, use systemic insecticides.",
+    "ایفڈز چھوٹے کیڑے ہوتے ہیں۔ نیم آئل یا انسیکٹی سائیڈل صابن کا استعمال کریں۔ لیڈی بگس مددگار ہیں۔ زیادہ مسئلہ ہو تو سسٹمک اسپرے کریں۔"
+  ],
+  "Black Rust": [
+    "Use rust-resistant wheat and spray Propiconazole early. Remove extra wheat and weeds from field.",
+    "زنگ برداشت کرنے والی گندم لگائیں اور شروع میں پروپیکونازول کا سپرے کریں۔ فالتو پودے اور گھاس ہٹا دیں۔"
+  ],
+  "Blast": [
+    "Use clean seeds, avoid too much nitrogen, rotate crops, and spray Tricyclazole.",
+    "صاف بیج استعمال کریں، زیادہ نائٹروجن سے بچیں، فصل تبدیل کریں اور ٹرائی سائیکلازول سپرے کریں۔"
+  ],
+  "Brown Rust": [
+    "Grow resistant wheat and use Mancozeb or Propiconazole. Check crop often during heading stage.",
+    "زنگ برداشت کرنے والی گندم لگائیں۔ مینکوزیب یا پروپیکونازول سپرے کریں۔ فصل کو ہیڈنگ کے وقت چیک کریں۔"
+  ],
+  "Common Root Rot": [
+    "Rotate crops, improve drainage, and don’t plant wheat after wheat.",
+    "فصل تبدیل کریں، پانی کی نکاسی بہتر کریں، اور مسلسل گندم نہ اگائیں۔"
+  ],
+  "Fusarium Head Blight": [
+    "Rotate crops, use strong seeds, and spray Caramba or Prosaro during flowering.",
+    "فصل تبدیل کریں، مضبوط بیج استعمال کریں، اور پھول آنے پر کرآمبا یا پروسارو سپرے کریں۔"
+  ],
+  "Healthy": [
+    "Your crop is healthy. Keep irrigating on time, fertilize well, and check for pests regularly.",
+    "آپ کی فصل صحت مند ہے۔ بروقت پانی دیں، کھاد متوازن رکھیں، اور کیڑوں کا جائزہ لیتے رہیں۔"
+  ],
+  "Leaf Blight": [
+    "Use Azoxystrobin spray and rotate crops to reduce disease risk.",
+    "ایزوکسیسٹرابن کا سپرے کریں اور فصل تبدیل کریں تاکہ بیماری کم ہو۔"
+  ],
+  "Mildew": [
+    "Use sulfur sprays and give plants space for better airflow.",
+    "سلفر کا سپرے کریں اور پودوں کے درمیان فاصلہ رکھیں تاکہ ہوا گزر سکے۔"
+  ],
+  "Mite": [
+    "Spray neem oil or use mite killers. Helpful mites also control them.",
+    "نیم کا تیل یا مائٹ مار دوا استعمال کریں۔ کچھ اچھے مائٹس بھی انہیں قابو میں رکھتے ہیں۔"
+  ],
+  "Septoria": [
+    "Grow strong seeds, rotate crops, and spray Chlorothalonil or Tebuconazole early.",
+    "مزاحمتی بیج لگائیں، فصل تبدیل کریں، اور شروع میں کلورو تھالونیل یا ٹیبوکونازول سپرے کریں۔"
+  ],
+  "Smut": [
+    "Use treated seeds, grow resistant wheat, and remove infected heads.",
+    "دوائی لگے بیج استعمال کریں، مزاحمتی گندم لگائیں، اور خراب بالیاں نکال دیں۔"
+  ],
+  "Stem fly": [
+    "Treat seeds before sowing and plant on time. Avoid delays.",
+    "بیج کو دوا لگائیں اور وقت پر کاشت کریں۔ دیر نہ کریں۔"
+  ],
+  "Tan spot": [
+    "Clean field, rotate crops, and use fungicide early.",
+    "کھیت صاف رکھیں، فصل تبدیل کریں، اور شروع میں دوا کا استعمال کریں۔"
+  ],
+  "Yellow Rust": [
+    "Use rust-resistant wheat and spray Tebuconazole or Triadimefon early.",
+    "زنگ برداشت کرنے والی گندم لگائیں اور شروع میں ٹیبوکونازول یا ٹریاڈایمفان سپرے کریں۔"
+  ]
+}
